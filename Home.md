@@ -3,6 +3,7 @@ Bienvenidos a nuestra wiki para este curso, esperamos que os guste!
 
 ![](https://conceptodefinicion.de/wp-content/uploads/2014/10/resumen.jpg)
 
-
+**INDICE**
+---------------------------------------------------------------------------------------------------
 Esto son nuestros puntos en los que hemos repartido el resumen:
 1. [Introducción Caos, procesos, agilildad…; Manifiesto Ágil; Concepto clásico de gestión de proyectos](https://github.com/dpg1002/GESPRO_teoria_19/wiki/1.-Introducci%C3%B3n-Caos,-procesos,-agilildad%E2%80%A6;-Manifiesto-%C3%81gil;-Concepto-cl%C3%A1sico-de-gesti%C3%B3n-de-proyectos)
