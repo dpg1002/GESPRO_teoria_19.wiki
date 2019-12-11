@@ -1,7 +1,7 @@
 _**Bienvenidos a nuestra wiki para este curso, esperamos que os guste!**_
 
 
-![](https://github.com/dpg1002/GESPRO_teoria_19/blob/master/images/scrum1.png)
+![](https://github.com/dpg1002/GESPRO_teoria_19/blob/master/images/scrum%20notici.jpg)
 
 ****INDICE****
 ---------------------------------------------------------------------------------------------------
