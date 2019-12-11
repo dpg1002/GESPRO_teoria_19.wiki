@@ -1,7 +1,7 @@
 Bienvenidos a nuestra wiki para este curso, esperamos que os guste!
 
 
-![](https://conceptodefinicion.de/wp-content/uploads/2014/10/resumen.jpg)
+![](https://i1.wp.com/redhistoria.com/wp-content/uploads/2019/05/Resumen-de-texto.png?w=797&ssl=1)
 
 **INDICE**
 ---------------------------------------------------------------------------------------------------
