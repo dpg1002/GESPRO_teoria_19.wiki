@@ -1,1 +1,2 @@
-Welcome to the GESPRO_teoria_19 wiki!
+Bienvenidos a nuestra wiki para este curso, esperamos que os guste!
+![](https://conceptodefinicion.de/wp-content/uploads/2014/10/resumen.jpg)
