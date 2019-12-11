@@ -1,1 +1,0 @@
-![](https://conceptodefinicion.de/wp-content/uploads/2014/10/resumen.jpg)
