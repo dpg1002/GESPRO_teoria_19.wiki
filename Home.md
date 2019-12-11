@@ -1,7 +1,7 @@
 _**Bienvenidos a nuestra wiki para este curso, esperamos que os guste!**_
 
 
-![](https://i1.wp.com/redhistoria.com/wp-content/uploads/2019/05/Resumen-de-texto.png?w=797&ssl=1)
+![](https://github.com/dpg1002/GESPRO_teoria_19/blob/master/images/scrum1.png)
 
 ****INDICE****
 ---------------------------------------------------------------------------------------------------
