@@ -11,4 +11,4 @@ Esto son nuestros puntos en los que hemos repartido el _resumen_:
 4. [Gestión de proyectos: ¿formal o ágil?](https://github.com/dpg1002/GESPRO_teoria_19/wiki/4.-Gesti%C3%B3n-de-proyectos:-%C2%BFformal-o-%C3%A1gil%3F)
 5. [Introducción al modelo Scrum para desarrollo de Software](https://github.com/dpg1002/GESPRO_teoria_19/wiki/5.-Introducci%C3%B3n-al-modelo-Scrum-para-desarrollo-de-Software)
 9. [Medición: consideraciones; Medición: Las Unidades; Medición: Usos y herramientas](https://github.com/dpg1002/GESPRO_teoria_19/wiki/9.-Medici%C3%B3n:-consideraciones;-Medici%C3%B3n:-Las-Unidades;-Medici%C3%B3n:-Usos-y-herramientas)
-8. [Scrum: Las reuniones] (https://github.com/dpg1002/GESPRO_teoria_19/wiki/8.-Scrum:-Las-reuniones)
+8. Scrum: Las reuniones (https://github.com/dpg1002/GESPRO_teoria_19/wiki/8.-Scrum:-Las-reuniones)
