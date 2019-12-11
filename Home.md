@@ -7,3 +7,4 @@ _**Bienvenidos a nuestra wiki para este curso, esperamos que os guste!**_
 ---------------------------------------------------------------------------------------------------
 Esto son nuestros puntos en los que hemos repartido el _resumen_:
 1. [Introducción Caos, procesos, agilildad…; Manifiesto Ágil; Concepto clásico de gestión de proyectos](https://github.com/dpg1002/GESPRO_teoria_19/wiki/1.-Introducci%C3%B3n-Caos,-procesos,-agilildad%E2%80%A6;-Manifiesto-%C3%81gil;-Concepto-cl%C3%A1sico-de-gesti%C3%B3n-de-proyectos)
+5. [Introducción al modelo Scrum para desarrollo de Software](https://github.com/dpg1002/GESPRO_teoria_19/wiki/5.-Introducci%C3%B3n-al-modelo-Scrum-para-desarrollo-de-Software)
