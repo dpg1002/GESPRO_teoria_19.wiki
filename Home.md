@@ -6,4 +6,3 @@ Bienvenidos a nuestra wiki para este curso, esperamos que os guste!
 
 Esto son nuestros puntos en los que hemos repartido el resumen:
 
-* 1. 
